@@ -3,7 +3,7 @@ Tugas Besar Mata Kuliah Kecerdasan Buatan untuk memprediksi resiko SPPG pada Pro
 
 ## Link
 - [Laporan](https://drive.google.com/file/d/1hAuioQCeTXwFaIOxtLMyt5WjTJtQ86yh/view?usp=sharing)
-- [Video]()
+- [Video](https://youtu.be/Jib31D_PvDs?si=jr1a4BrJoN7duKTF)
 - [Streamlit](https://prediksi-resiko-sppg-mbg-knn-naive-bayes.streamlit.app/)
 
 ## Sumber dataset
