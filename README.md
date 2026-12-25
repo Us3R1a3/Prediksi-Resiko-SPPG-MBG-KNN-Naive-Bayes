@@ -2,9 +2,9 @@
 Tugas Besar Mata Kuliah Kecerdasan Buatan untuk memprediksi resiko SPPG pada Program MBG dengan mengklasifikasikan "Beresiko" atau "Aman" berdasarkan data Marginal-Quality-At-Risk dan Non-Compliant-Intervention-Required.
 
 ## Link
-Laporan :
-Video :
-Streamlit :
+- [Laporan]()
+- [Video]()
+- [Streamlit]()
 
 ## Sumber dataset
 https://www.kaggle.com/datasets/luthfimuthathohirin/indonesia-makan-bergizi-gratis-mbg-telemetry
