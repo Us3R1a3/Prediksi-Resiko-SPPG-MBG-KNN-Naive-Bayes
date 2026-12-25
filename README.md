@@ -7,4 +7,4 @@ Tugas Besar Mata Kuliah Kecerdasan Buatan untuk memprediksi resiko SPPG pada Pro
 - [Streamlit]()
 
 ## Sumber dataset
-https://www.kaggle.com/datasets/luthfimuthathohirin/indonesia-makan-bergizi-gratis-mbg-telemetry
+Kaggle : https://www.kaggle.com/datasets/luthfimuthathohirin/indonesia-makan-bergizi-gratis-mbg-telemetry
