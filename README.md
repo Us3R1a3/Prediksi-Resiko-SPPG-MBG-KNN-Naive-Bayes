@@ -2,7 +2,7 @@
 Tugas Besar Mata Kuliah Kecerdasan Buatan untuk memprediksi resiko SPPG pada Program MBG dengan mengklasifikasikan "Beresiko" atau "Aman" berdasarkan data Marginal-Quality-At-Risk dan Non-Compliant-Intervention-Required.
 
 ## Link
-- [Laporan]()
+- [Laporan](https://drive.google.com/file/d/1hAuioQCeTXwFaIOxtLMyt5WjTJtQ86yh/view?usp=sharing)
 - [Video]()
 - [Streamlit](https://prediksi-resiko-sppg-mbg-knn-naive-bayes.streamlit.app/)
 
